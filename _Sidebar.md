@@ -1,3 +1,4 @@
+* [Home](https://github.com/zombah/cm-paz00/wiki)
 * [Installation Guide](https://github.com/zombah/cm-paz00/wiki/InstallGuide)
 * [Legacy Install Guide](https://github.com/zombah/cm-paz00/wiki/DeprecatedInstallGuide) 
 * [Tips and Tweaks](https://github.com/zombah/cm-paz00/wiki/TipsAndTweaks) 
