@@ -1,5 +1,5 @@
-**[Installation Guide](InstallGuide.md)**                                                                                   
-<b><a href='DeprecatedInstallGuide.md'>Legacy Install Guide</a></b> 
-<b><a href='TipsAndTweaks.md'>Tips and Tweaks</a></b> 
-<b><a href='Changelog.md'>Changelog</a></b> 
-<b><a href='Faq.md'>FAQ</a></b>
+* [Installation Guide](https://github.com/zombah/cm-paz00/wiki/InstallGuide)
+* [Legacy Install Guide](https://github.com/zombah/cm-paz00/wiki/DeprecatedInstallGuide.md) 
+* [Tips and Tweaks](https://github.com/zombah/cm-paz00/wiki/TipsAndTweaks) 
+* [Changelog](https://github.com/zombah/cm-paz00/wiki/Changelog) 
+* [FAQ](https://github.com/zombah/cm-paz00/wiki/Faq)
