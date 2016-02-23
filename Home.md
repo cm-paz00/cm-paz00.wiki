@@ -20,7 +20,6 @@ Firmware now support all possible Toshiba AC100 models. <br>
 <b>Looking for volunteers to help fixing it</b>
 
 <h2>Sources</h2>
-<br>
 <a href='https://github.com/zombah/android_kernel_toshiba_ac100'>Linux kernel 3.1.10 source</a><br>
 <a href='https://github.com/zombah/android_device_toshiba_paz00-common'>Android paz00-common device tree</a><br>
 <a href='https://github.com/zombah/android_device_toshiba_ac100'>Android ac100 specific config</a><br>
